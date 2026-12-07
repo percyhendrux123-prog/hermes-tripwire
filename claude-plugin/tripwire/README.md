@@ -107,3 +107,11 @@ Run `claude plugin uninstall axiom-tripwire` and, if you added the marketplace, 
 I designed it, set the rules for what it may record, and tested it on my own system. AI agents wrote the code under my spec and review. I read Python; I don't claim to write it by hand.
 
 Percy Keith, Deploy Axiom. MIT license.
+
+## Grok Build (Terminal UI)
+
+**On Grok:** Requires Python 3. Logs only Grok `PermissionDenied` as the five-field metadata record in `$GROK_PLUGIN_DATA/tripwire/events.jsonl` (or `TRIPWIRE_FILE`). It does not infer human declines, hook vetoes, subagent ownership or reasons where Grok supplies no such evidence.
+
+`PermissionDenied` → `PermissionDenied`; `agent.spawn` has `SubagentStart` as an observation, but `tool.check` / refusal-specific `session.append` have no equivalent refusal detail.
+
+Use `grok inspect --json` with the plugin root to verify discovery and trust before relying on this port.

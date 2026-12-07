@@ -1,0 +1,12 @@
+{
+  "name": "axiom-tripwire",
+  "description": "Private metadata-only log of Grok PermissionDenied events; not comprehensive refusal coverage.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Deploy Axiom"
+  },
+  "homepage": "https://github.com/percyhendrux123-prog/hermes-tripwire",
+  "repository": "https://github.com/percyhendrux123-prog/hermes-tripwire",
+  "license": "MIT",
+  "hooks": "./hooks/grok.json"
+}
